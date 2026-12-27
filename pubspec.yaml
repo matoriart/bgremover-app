@@ -1,0 +1,17 @@
+name: bgremover
+description: Offline AI background remover
+publish_to: none
+version: 1.0.0+1
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_onnxruntime: ^1.8.0
+  image_picker: ^1.1.2
+  image: ^4.2.0
+  gal: ^2.3.0
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/models/
