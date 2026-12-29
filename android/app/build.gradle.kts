@@ -5,7 +5,7 @@ plugins {
 }
 
 android {
-    namespace = "com.example.bgremover_rust"
+    namespace = "com.zoe.bgremover"
     compileSdk = flutter.compileSdkVersion
     ndkVersion = flutter.ndkVersion
 
